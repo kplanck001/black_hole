@@ -1,3 +1,11 @@
+## My changes
+- Replaced the accretion disk's orange gradient with a rainbow spiral
+  (geodesic.comp)
+
+Forked from kavan010/black_hole. All credit for the original simulation
+goes to the author.
+
+---
 # **black**_**hole**
 
 Black hole simulation project
